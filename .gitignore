@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.terraform/
+.tfvars
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build and distribution outputs
+dist/
+build/
+.next/
+.nuxt/
+out/
+*.tsbuildinfo
+*.tgz
+
+# Logs and runtime data
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.seed
+
+# Test coverage and caches
+coverage/
+.nyc_output/
+.npm/
+.eslintcache
+.cache/
+
+# OS and other files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
